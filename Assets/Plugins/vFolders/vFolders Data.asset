@@ -78,6 +78,7 @@ MonoBehaviour:
     - 58ce8b2ff4b7bcf4f8e9e8db3d0e333d
     - 9a3798fca9e37a34cb6a7c65ee3f89a5
     - fba942bdd42eca340a5fe25882320d86
+    - 3f33c526f58edd74ba96cf9367bf7c94
     values:
     - iconNameOrGuid: FreeformLayoutGroup Icon
       colorIndex: 0
@@ -332,6 +333,10 @@ MonoBehaviour:
       isIconRecursive: 0
       isColorRecursive: 0
     - iconNameOrGuid: WaitSpin00
+      colorIndex: 0
+      isIconRecursive: 0
+      isColorRecursive: 0
+    - iconNameOrGuid: Material On Icon
       colorIndex: 0
       isIconRecursive: 0
       isColorRecursive: 0

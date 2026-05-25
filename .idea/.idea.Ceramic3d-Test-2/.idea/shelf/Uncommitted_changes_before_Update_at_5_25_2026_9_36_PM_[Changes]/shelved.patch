@@ -1,0 +1,80 @@
+Index: .idea/.idea.Ceramic3d-Test-2/.idea/misc.xml
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/.idea/.idea.Ceramic3d-Test-2/.idea/misc.xml b/.idea/.idea.Ceramic3d-Test-2/.idea/misc.xml
+new file mode 100644
+--- /dev/null	(date 1779734136839)
++++ b/.idea/.idea.Ceramic3d-Test-2/.idea/misc.xml	(date 1779734136839)
+@@ -0,0 +1,8 @@
++<?xml version="1.0" encoding="UTF-8"?>
++<project version="4">
++  <component name="SshConsoleOptionsProvider">
++    <option name="myEncoding" value="UTF-8" />
++    <option name="myConnectionType" value="NONE" />
++    <option name="myConnectionId" value="" />
++  </component>
++</project>
+\ No newline at end of file
+Index: .idea/.idea.Ceramic3d-Test-2/.idea/vcs.xml
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/.idea/.idea.Ceramic3d-Test-2/.idea/vcs.xml b/.idea/.idea.Ceramic3d-Test-2/.idea/vcs.xml
+new file mode 100644
+--- /dev/null	(date 1779734143231)
++++ b/.idea/.idea.Ceramic3d-Test-2/.idea/vcs.xml	(date 1779734143231)
+@@ -0,0 +1,6 @@
++<?xml version="1.0" encoding="UTF-8"?>
++<project version="4">
++  <component name="VcsDirectoryMappings">
++    <mapping directory="" vcs="Git" />
++  </component>
++</project>
+\ No newline at end of file
+Index: .idea/.idea.Ceramic3d-Test-2/.idea/indexLayout.xml
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/.idea/.idea.Ceramic3d-Test-2/.idea/indexLayout.xml b/.idea/.idea.Ceramic3d-Test-2/.idea/indexLayout.xml
+new file mode 100644
+--- /dev/null	(date 1779734143240)
++++ b/.idea/.idea.Ceramic3d-Test-2/.idea/indexLayout.xml	(date 1779734143240)
+@@ -0,0 +1,8 @@
++<?xml version="1.0" encoding="UTF-8"?>
++<project version="4">
++  <component name="UserContentModel">
++    <attachedFolders />
++    <explicitIncludes />
++    <explicitExcludes />
++  </component>
++</project>
+\ No newline at end of file
+Index: .idea/.idea.Ceramic3d-Test-2/.idea/.gitignore
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/.idea/.idea.Ceramic3d-Test-2/.idea/.gitignore b/.idea/.idea.Ceramic3d-Test-2/.idea/.gitignore
+new file mode 100644
+--- /dev/null	(date 1779734145344)
++++ b/.idea/.idea.Ceramic3d-Test-2/.idea/.gitignore	(date 1779734145344)
+@@ -0,0 +1,15 @@
++# Default ignored files
++/shelf/
++/workspace.xml
++# Rider ignored files
++/modules.xml
++/.idea.Ceramic3d-Test-2.iml
++/contentModel.xml
++/projectSettingsUpdater.xml
++# Editor-based HTTP Client requests
++/httpRequests/
++# Ignored default folder with query files
++/queries/
++# Datasource local storage ignored files
++/dataSources/
++/dataSources.local.xml
